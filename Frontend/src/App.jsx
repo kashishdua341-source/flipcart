@@ -11,7 +11,7 @@ function App() {
   useEffect(() => {
     const t = localStorage.getItem("token");
     if (t) {
-      setLogin(true);  // ✅ if token exists, user stays logged in
+      setLogin(true);  
     }
   }, []);
 
